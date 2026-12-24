@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Leon Tager — Software Engineer</title>
-<meta name="description" content="Resume of Leon Tager, Staff Frontend Software Engineer at Airbnb.">
+<title>Leon Tager — Staff Full-Stack Engineer</title>
+<meta name="description" content="Resume of Leon Tager, Staff Full-Stack Engineer at Airbnb.">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -377,7 +377,8 @@
   }
 
   @media print {
-    :root { font-size: 11.8px; }
+    /* Tuned to fill the page: the largest size, in 0.2px steps, that still prints on one page. */
+    :root { font-size: 12.8px; }
 
     body { background: #fff; }
 
@@ -386,7 +387,10 @@
     .page {
       grid-template-columns: 200px 1fr;
       gap: 0 28px;
-      min-block-size: 0;
+      /* Fills the sheet so the sidebar divider reaches the bottom margin.
+         Letter height (11in) minus the @page block margins (2 × 0.35in) is 10.3in;
+         0.1in of slack keeps rounding from spilling onto a second page. */
+      min-block-size: 10.2in;
       max-inline-size: 100%;
     }
 
@@ -456,7 +460,7 @@
       <div class="avatar" aria-hidden="true">LT</div>
       <div>
         <h1>Leon Tager</h1>
-        <p class="role">Staff Software Engineer</p>
+        <p class="role">Staff Full-Stack Engineer</p>
       </div>
     </div>
 
@@ -509,6 +513,23 @@
       </div>
 
       <div class="skill-group">
+        <h3>AI</h3>
+        <div class="pill-row">
+          <span class="pill">LLM evaluation</span>
+          <span class="pill">LLM observability</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
+        <h3>Data</h3>
+        <div class="pill-row">
+          <span class="pill">SQL</span>
+          <span class="pill">Superset</span>
+          <span class="pill">Grafana</span>
+        </div>
+      </div>
+
+      <div class="skill-group">
         <h3>Other</h3>
         <div class="pill-row">
           <span class="pill">AWS</span>
@@ -523,7 +544,7 @@
       <ul class="lang-list">
         <li><span>TypeScript</span></li>
         <li><span>JavaScript</span></li>
-        <li><span>Scala</span></li>
+        <li><span>Python</span></li>
         <li><span>Java</span></li>
       </ul>
     </section>
@@ -532,26 +553,30 @@
   <main id="main-content">
     <section aria-labelledby="experience-heading">
       <h2 class="section-title" id="experience-heading">Experience</h2>
-      <p class="exp-summary">18+ years building and leading frontend engineering across fintech, ads, and travel — from individual contributor to setting technical direction for AI tooling and community platforms used by thousands of employees and ambassadors.</p>
+      <p class="exp-summary">Full-stack engineer with 18+ years in insurance, advertising and travel. Currently a tech lead at Airbnb, building tools for AI developers and support teams.</p>
 
       <div class="timeline">
         <div class="timeline-item current">
           <div class="tl-dates">2021 — Current</div>
           <div class="tl-org"><span class="org-badge" style="background:#FF5A5F;" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path fill="#fff" d="M12.001 18.275c-1.353-1.697-2.148-3.184-2.413-4.457-.263-1.027-.16-1.848.291-2.465.477-.71 1.188-1.056 2.121-1.056s1.643.345 2.12 1.063c.446.61.558 1.432.286 2.465-.291 1.298-1.085 2.785-2.412 4.458zm9.601 1.14c-.185 1.246-1.034 2.28-2.2 2.783-2.253.98-4.483-.583-6.392-2.704 3.157-3.951 3.74-7.028 2.385-9.018-.795-1.14-1.933-1.695-3.394-1.695-2.944 0-4.563 2.49-3.927 5.382.37 1.565 1.352 3.343 2.917 5.332-.98 1.085-1.91 1.856-2.732 2.333-.636.344-1.245.558-1.828.609-2.679.399-4.778-2.2-3.825-4.88.132-.345.395-.98.845-1.961l.025-.053c1.464-3.178 3.242-6.79 5.285-10.795l.053-.132.58-1.116c.45-.822.635-1.19 1.351-1.643.346-.21.77-.315 1.246-.315.954 0 1.698.558 2.016 1.007.158.239.345.557.582.953l.558 1.089.08.159c2.041 4.004 3.821 7.608 5.279 10.794l.026.025.533 1.22.318.764c.243.613.294 1.222.213 1.858zm1.22-2.39c-.186-.583-.505-1.271-.9-2.094v-.03c-1.889-4.006-3.642-7.608-5.307-10.844l-.111-.163C15.317 1.461 14.468 0 12.001 0c-2.44 0-3.476 1.695-4.535 3.898l-.081.16c-1.669 3.236-3.421 6.843-5.303 10.847v.053l-.559 1.22c-.21.504-.317.768-.345.847C-.172 20.74 2.611 24 5.98 24c.027 0 .132 0 .265-.027h.372c1.75-.213 3.554-1.325 5.384-3.317 1.829 1.989 3.635 3.104 5.382 3.317h.372c.133.027.239.027.265.027 3.37.003 6.152-3.261 4.802-6.975z"/></svg></span>Airbnb</div>
-          <div class="tl-role">Staff Frontend Software Engineer</div>
+          <div class="tl-role">Staff Full-Stack Engineer</div>
 
-          <p class="tl-group-label">Machine learning infrastructure</p>
+          <p class="tl-group-label">AI Foundation</p>
           <ul class="bullets">
-            <li>Tech lead for Gen AI Studio, Airbnb's platform for building generative AI applications, now used by hundreds of engineers across the company.</li>
-            <li>Designed the frontend architecture and built the core workflows: prompt and dataset management, model evaluation, and side-by-side comparison of model outputs.</li>
-            <li>Turned research-stage ML tooling into a product: worked with ML, infra, and product partners to define requirements and cut the time from idea to working prototype.</li>
+            <li>Served as tech lead for GenAI Studio, Airbnb's internal platform used by hundreds of engineers to build dozens of generative AI applications.</li>
+            <li>Designed the frontend architecture and built core workflows for prompt and dataset management, model evaluation, and side-by-side comparison of model outputs.</li>
+            <li>Defined the metrics Airbnb leadership uses to track how long AI applications take to reach production and assess whether developer tooling shortens that cycle.</li>
           </ul>
 
-          <p class="tl-group-label">Community support platform</p>
+          <p class="tl-group-label">Community Support Platform</p>
           <ul class="bullets">
-            <li>Tech lead for Ambassador Productivity, the tools used daily by 15,000+ support ambassadors, setting technical direction and performance standards for the team.</li>
-            <li>Shipped generative AI into ambassador workflows, including conversation summaries, suggested responses, and phone call transcription.</li>
-            <li>Led the company-wide frontend hiring working group, standardizing interview questions and rubrics for every frontend loop at Airbnb.</li>
+            <li>Set technical direction and performance standards for the team building tools used daily by 15,000+ support agents.</li>
+            <li>Shipped conversation summaries, suggested replies, and call transcription into support agents' daily workflows.</li>
+          </ul>
+
+          <p class="tl-group-label">Hiring</p>
+          <ul class="bullets">
+            <li>Led Airbnb's company-wide frontend hiring working group and standardized interview questions and scoring rubrics across all frontend interview loops.</li>
           </ul>
         </div>
 
@@ -561,8 +586,7 @@
           <ul class="bullets">
             <li>Tech lead for the revenue and ads management team; led development of key applications to help monetize Twitter ads.</li>
             <li>Designed a survey system to measure ad impact across randomized experiments.</li>
-            <li>Deeply involved in standardizing the hiring process of engineers across the org.</li>
-            <li>Developed several UI components used across the entire company.</li>
+            <li>Built company-wide UI components and helped standardize engineering hiring.</li>
             <li>Built batch processing pipelines to enable various Twitter Ads analytics use cases.</li>
           </ul>
         </div>
@@ -572,8 +596,7 @@
           <div class="tl-org"><span class="org-logo-plain" aria-hidden="true"><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="11.408" height="11.408" fill="#F25022"/><rect x="12.594" y="0" width="11.408" height="11.408" fill="#7FBA00"/><rect x="0" y="12.594" width="11.408" height="11.408" fill="#00A4EF"/><rect x="12.594" y="12.594" width="11.408" height="11.408" fill="#FFB900"/></svg></span>Microsoft</div>
           <ul class="bullets">
             <li>Led a redesign effort across Bing Ads to bring the UI a more consistent look.</li>
-            <li>Improved productivity by setting up hot-reloading, automated formatting, linting, and source map generation across the system.</li>
-            <li>Built unit, integration, and E2E tests for Bing Ads.</li>
+            <li>Set up the Bing Ads frontend toolchain: hot reloading, auto-formatting, linting, source maps and automated tests.</li>
           </ul>
         </div>
 
@@ -581,7 +604,7 @@
           <div class="tl-dates">2008 — 2013</div>
           <div class="tl-org"><span class="org-badge" style="background:#00539B;font-size:0.72rem;" aria-hidden="true">N</span>Northbridge Financial</div>
           <ul class="bullets">
-            <li>Developed and maintained key applications to allow processing claims and determining premiums.</li>
+            <li>Developed and maintained the applications used to process claims and set premiums.</li>
           </ul>
         </div>
       </div>
@@ -596,7 +619,7 @@
         </div>
         <div class="talk">
           <h3><a href="https://talks.tager.cc/talk/will-you-be-my-covariant" target="_blank" rel="noopener noreferrer">Will you be my covariant</a></h3>
-          <p>Discovering the meaning of covariance and contravariance.</p>
+          <p>Covariance and contravariance, demystified.</p>
         </div>
         <div class="talk">
           <h3><a href="https://slides.com/leontager/are-you-my-type" target="_blank" rel="noopener noreferrer">What &lt;T&gt;ype are you?</a></h3>
